@@ -1,0 +1,15 @@
+C001,Nguyen Van A,0901112223,angyuyen@email.com,12 Nguyen Chi Thanh,1990-05-15,VIP,1500,ACTIVE
+C002,Tran Thi B,0912345678,tranthib@email.com,45 Le Loi HCM,1995-11-20,Thuong,450,ACTIVE
+C003,Le Minh C,0987654321,minhcle@email.com,78 Tran Hung Dao DN,1988-03-01,Thanh vien,980,ACTIVE
+C004,Pham Thi D,0334567890,phamdt@email.com,10 Hai Ba Trung HP,2000-08-10,Thuong,210,ACTIVE
+C005,Hoang Van E,0778899001,hoangve@email.com,22 Vo Van Tan VT,1992-01-25,VIP,2800,ACTIVE
+C006,Vu Thi G,0889900112,vuhtg@email.com,33 Phan Chau Trinh HN,1997-06-30,Thanh vien,750,ACTIVE
+C007,Nguyen Duc H,0932109876,nguyendh@email.com,50 Nguyen Hue HCM,1985-12-05,Thuong,300,ACTIVE
+C008,Dinh Thi K,0965432109,dinhthik@email.com,66 Ly Thuong Kiet ,1999-04-18,VIP,1200,ACTIVE
+C009,Mai Van L,0390123456,maivanl@email.com,99 Bach Dang HP,1993-09-07,Thanh vien,600,ACTIVE
+C010,Truong Thi M,0812345678,truongtm@email.com,15 Hung Vuong VT,2001-02-14,Thuong,150,ACTIVE
+C011,Do Van N,0947778889,dovn@email.com,40 Kim Ma HN,1980-10-28,VIP,5000,ACTIVE
+C012,Cao Thi P,0976665554,caothip@email.com,88 Pasteur HCM,1996-07-03,Thuong,80,ACTIVE
+C013,Phung Van Q,0928889990,phungvq@email.com,11 Ngo Quyen ,1991-04-04,Thanh vien,400,ACTIVE
+C014,Huynh Thi R,0383332221,huynhtr@email.com,25 Dien Bien Phu ,1994-08-22,Thuong,90,ACTIVE
+C015,Nguyen Thi S,0951112223,nguyents@email.com,55 Ly Tu Trong ,1989-11-11,VIP,3500,ACTIVE

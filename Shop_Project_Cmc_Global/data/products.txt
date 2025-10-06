@@ -1,0 +1,16 @@
+P001,Iphone 5S,Dien thoai,Apple,2.599E7,3.299E7,25,Flagship 2025,ACTIVE
+P002,Laptop Dell,Laptop,Dell,2.199E7,2.899E7,15,Laptop mong nhe,ACTIVE
+P003,Tai nghe Sony,Phu kien,Sony,6990000.0,8990000.0,40,Tai nghe chong on,ACTIVE
+P004,Chuot Logitech ,Phu kien,Logitech,1890000.0,2490000.0,60,Chuot khong day,ACTIVE
+P005,Smartwatch Samsung,Dong ho,Samsung,5990000.0,7990000.0,30,Dong ho thong minh,ACTIVE
+P006,Man hinh LG ,Man hinh,LG,1.099E7,1.499E7,10,Man hinh cong sieu,ACTIVE
+P007,O cung SSD Sam,Luu tru,Samsung,2590000.0,3590000.0,35,O cung SSD PCIe Gen,ACTIVE
+P008,Ban phim co,Phu kien,Keychron,1690000.0,2290000.0,20,Ban phim co,ACTIVE
+P009,Camera Pocket,Camera,GoPro,8990000.0,1.199E7,12,Camera hanh trinh,ACTIVE
+P010,Loa Bluetooth,Am thanh,JBL,2990000.0,3990000.0,25,Loa di dong chong nuoc,ACTIVE
+P011,Dien thoai Xiaomi,Dien thoai,Xiaomi,1.899E7,2.399E7,18,Camera Leica,ACTIVE
+P012,Laptop MacBook,Laptop,Apple,2.499E7,2.999E7,20,Chip M3 hieu nang cao,ACTIVE
+P013,Tai nghe AirPods,Phu kien,Apple,4990000.0,5990000.0,50,Tai nghe chong on,ACTIVE
+P014,Man hinh ASUS,Man hinh,ASUS,7490000.0,9990000.0,14,Man hinh do hoa,ACTIVE
+P015,O cung HDD,Luu tru,Seagate,1290000.0,1790000.0,45,O cung HDD,ACTIVE
+P016,Iphone 11,Dien thoai,Iphone,20000.0,30000.0,2,Hang China,ACTIVE

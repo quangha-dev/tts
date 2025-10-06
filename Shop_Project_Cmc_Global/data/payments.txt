@@ -1,0 +1,13 @@
+TT001,D001,Chuyen khoan,31500000,2024-09-01,TXN821A4B,Hoan tat,COD
+TT002,D002,Tien mat,7125000,2024-09-01,TXN902C5D,Hoan tat,COD
+TT003,D003,The tin dung,10000000,2024-09-02,TXN113E6F,Hoan tat,COD
+TT004,D006,The tin dung,15300000,2024-09-03,TXN456G7H,Hoan tat,COD
+TT005,D008,The tin dung,37800000,2024-09-04,TXN777I8J,Hoan tat,COD
+TT006,D009,Tien mat,8360000,2024-09-05,TXN234K9L,Hoan tat,COD
+TT007,D011,Tien mat,1700000,2024-09-06,TXN555M0N,Hoan tat,COD
+TT008,D012,The tin dung,5850000,2024-09-06,TXN666P1Q,Hoan tat,COD
+TT009,D014,Tien mat,4560000,2024-09-07,TXN999R2S,Hoan tat,COD
+TT010,D004,Tien mat,2500000,2024-09-08,Pending,Chua thanh toan,COD
+TT011,D013,Chuyen khoan,3200000,2024-09-08,Pending,Chua thanh toan,Dang cho xac nhan
+TT012,D010,Chuyen khoan,25650000,2024-09-09,Pending,Chua thanh toan,Chờ khach hang thanh toan
+TT013,D015,Chuyen khoan,950000,2024-09-09,Pending,Chua thanh toan,Chờ khach hang thanh toan
